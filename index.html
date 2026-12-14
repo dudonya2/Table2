@@ -1,0 +1,299 @@
+﻿<html>
+<head>
+    <title>Книга рецептов</title>
+    <link rel="stylesheet" href="style.css"> 
+    <footer class="site-footer">
+        <p>Автор Александров Илья</p>
+    </footer>
+
+    <script src="script.js"></script>
+</head>
+<body>
+
+    <header class="site-header">
+        <img src="IMG/chickenleg.jpg" alt="Куриная ножка" class="header-logo">
+        <div class="header-text">
+            <h1>Книга рецептов</h1>
+            <p>Домашняя кухня и ресторанные хиты</p>
+        </div>
+    </header>
+
+    <main class="tabs">
+        <input type="radio" name="recipe-tabs" id="tab-1" checked>
+        <input type="radio" name="recipe-tabs" id="tab-2">
+        <input type="radio" name="recipe-tabs" id="tab-3">
+        <input type="radio" name="recipe-tabs" id="tab-4">
+
+        <nav class="tab-menu">
+            <label for="tab-1" class="tab-btn">Первое</label>
+            <label for="tab-2" class="tab-btn">Второе</label>
+            <label for="tab-3" class="tab-btn">Гарнир</label>
+            <label for="tab-4" class="tab-btn">Сделай сам</label>
+        </nav>
+
+        <div class="tab-content-wrapper">
+            
+            <!-- 1. ПЕРВОЕ -->
+            <section class="tab-content" id="content-1">
+                <h2 class="section-title">Первые блюда</h2>
+                <div class="recipe-grid">
+
+                    <article class="recipe-card" data-base-portions="4">
+                        <h3>Классический борщ</h3>
+                        <div class="portions-control">
+                            <span>Порций:</span>
+                            <button type="button" class="portion-btn minus">−</button>
+                            <span class="portion-count">4</span>
+                            <button type="button" class="portion-btn plus">+</button>
+                        </div>
+                        <h4>Ингредиенты:</h4>
+                        <ul class="ingredients-list">
+                            <li>Говядина на кости <span><strong class="amount" data-base="500">500</strong> г</span></li>
+                            <li>Свекла <span><strong class="amount" data-base="2">2</strong> шт.</span></li>
+                            <li>Картофель <span><strong class="amount" data-base="3">3</strong> шт.</span></li>
+                            <li>Капуста белокочанная <span><strong class="amount" data-base="250">250</strong> г</span></li>
+                            <li>Морковь <span><strong class="amount" data-base="1">1</strong> шт.</span></li>
+                            <li>Томатная паста <span><strong class="amount" data-base="2">2</strong> ст. л.</span></li>
+                        </ul>
+                        <p class="recipe-desc">Сварите бульон из говядины (1,5 часа). Добавьте нарезанный картофель и капусту. Отдельно обжарьте тертую свеклу и морковь с томатной пастой, переложите в кастрюлю и варите еще 10 минут.</p>
+                    </article>
+
+                    <article class="recipe-card" data-base-portions="3">
+                        <h3>Куриный суп с лапшой</h3>
+                        <div class="portions-control">
+                            <span>Порций:</span>
+                            <button type="button" class="portion-btn minus">−</button>
+                            <span class="portion-count">3</span>
+                            <button type="button" class="portion-btn plus">+</button>
+                        </div>
+                        <h4>Ингредиенты:</h4>
+                        <ul class="ingredients-list">
+                            <li>Куриная голень <span><strong class="amount" data-base="3">3</strong> шт.</span></li>
+                            <li>Вода <span><strong class="amount" data-base="1.5">1.5</strong> л</span></li>
+                            <li>Яичная лапша <span><strong class="amount" data-base="100">100</strong> г</span></li>
+                            <li>Картофель <span><strong class="amount" data-base="2">2</strong> шт.</span></li>
+                            <li>Морковь <span><strong class="amount" data-base="1">1</strong> шт.</span></li>
+                            <li>Укроп свежий <span><strong class="amount" data-base="15">15</strong> г</span></li>
+                        </ul>
+                        <p class="recipe-desc">Залейте курицу водой, доведите до кипения, снимите пену и варите 30 минут. Добавьте картофель и пассерованную морковь, через 10 минут всыпьте лапшу и варите до готовности.</p>
+                    </article>
+
+                    <article class="recipe-card" data-base-portions="4">
+                        <h3>Сырный крем-суп</h3>
+                        <div class="portions-control">
+                            <span>Порций:</span>
+                            <button type="button" class="portion-btn minus">−</button>
+                            <span class="portion-count">4</span>
+                            <button type="button" class="portion-btn plus">+</button>
+                        </div>
+                        <h4>Ингредиенты:</h4>
+                        <ul class="ingredients-list">
+                            <li>Куриное филе <span><strong class="amount" data-base="300">300</strong> г</span></li>
+                            <li>Плавленый сыр <span><strong class="amount" data-base="200">200</strong> г</span></li>
+                            <li>Картофель <span><strong class="amount" data-base="3">3</strong> шт.</span></li>
+                            <li>Лук репчатый <span><strong class="amount" data-base="1">1</strong> шт.</span></li>
+                            <li>Сливки 10% <span><strong class="amount" data-base="150">150</strong> мл</span></li>
+                            <li>Сухарики <span><strong class="amount" data-base="60">60</strong> г</span></li>
+                        </ul>
+                        <p class="recipe-desc">Отварите курицу с картофелем и обжаренным луком до мягкости. Взбейте блендером, добавьте тертый плавленый сыр и сливки, прогрейте до растворения сыра. Подавайте с сухариками.</p>
+                    </article>
+
+                </div>
+            </section>
+
+                        <!-- 2. ВТОРОЕ -->
+            <section class="tab-content" id="content-2">
+                <h2 class="section-title">Вторые блюда</h2>
+                <div class="recipe-grid">
+
+                    <article class="recipe-card" data-base-portions="2">
+                        <h3>Куриные голени в медово-горчичном соусе</h3>
+                        <div class="portions-control">
+                            <span>Порций:</span>
+                            <button type="button" class="portion-btn minus">−</button>
+                            <span class="portion-count">2</span>
+                            <button type="button" class="portion-btn plus">+</button>
+                        </div>
+                        <h4>Ингредиенты:</h4>
+                        <ul class="ingredients-list">
+                            <li>Куриные голени <span><strong class="amount" data-base="4">4</strong> шт.</span></li>
+                            <li>Мед жидкий <span><strong class="amount" data-base="1">1</strong> ст. л.</span></li>
+                            <li>Горчица дижонская <span><strong class="amount" data-base="1">1</strong> ст. л.</span></li>
+                            <li>Соевый соус <span><strong class="amount" data-base="2">2</strong> ст. л.</span></li>
+                            <li>Чеснок <span><strong class="amount" data-base="2">2</strong> зубчика</span></li>
+                        </ul>
+                        <p class="recipe-desc">Смешайте мед, горчицу, соевый соус и измельченный чеснок. Замаринуйте голени на 20 минут, затем запекайте в духовке при 190 °C около 35–40 минут до румяной корочки.</p>
+                    </article>
+
+                    <article class="recipe-card" data-base-portions="3">
+                        <h3>Бефстроганов с грибами</h3>
+                        <div class="portions-control">
+                            <span>Порций:</span>
+                            <button type="button" class="portion-btn minus">−</button>
+                            <span class="portion-count">3</span>
+                            <button type="button" class="portion-btn plus">+</button>
+                        </div>
+                        <h4>Ингредиенты:</h4>
+                        <ul class="ingredients-list">
+                            <li>Говяжья вырезка <span><strong class="amount" data-base="450">450</strong> г</span></li>
+                            <li>Шампиньоны <span><strong class="amount" data-base="200">200</strong> г</span></li>
+                            <li>Лук репчатый <span><strong class="amount" data-base="1">1</strong> шт.</span></li>
+                            <li>Сметана 20% <span><strong class="amount" data-base="150">150</strong> г</span></li>
+                            <li>Мука пшеничная <span><strong class="amount" data-base="1">1</strong> ст. л.</span></li>
+                        </ul>
+                        <p class="recipe-desc">Нарежьте говядину тонкими полосками и быстро обжарьте на сильном огне. Добавьте лук и грибы, обжарьте 5 минут, присыпьте мукой, влейте сметану с водой и тушите 15 минут.</p>
+                    </article>
+
+                    <article class="recipe-card" data-base-portions="2">
+                        <h3>Паста Карбонара</h3>
+                        <div class="portions-control">
+                            <span>Порций:</span>
+                            <button type="button" class="portion-btn minus">−</button>
+                            <span class="portion-count">2</span>
+                            <button type="button" class="portion-btn plus">+</button>
+                        </div>
+                        <h4>Ингредиенты:</h4>
+                        <ul class="ingredients-list">
+                            <li>Спагетти <span><strong class="amount" data-base="200">200</strong> г</span></li>
+                            <li>Бекон сырокопченый <span><strong class="amount" data-base="120">120</strong> г</span></li>
+                            <li>Яичные желтки <span><strong class="amount" data-base="2">2</strong> шт.</span></li>
+                            <li>Сыр Пармезан <span><strong class="amount" data-base="50">50</strong> г</span></li>
+                            <li>Чеснок <span><strong class="amount" data-base="1">1</strong> зубчик</span></li>
+                        </ul>
+                        <p class="recipe-desc">Отварите спагетти аль денте. Обжарьте бекон с раздавленным чесноком. Смешайте желтки с тертым пармезаном и черным перцем, соедините с горячей пастой и беконом вне плиты.</p>
+                    </article>
+
+                </div>
+            </section>
+            <!-- 3. ГАРНИР -->
+            <section class="tab-content" id="content-3">
+                <h2 class="section-title">Гарниры</h2>
+                <div class="recipe-grid">
+
+                    <article class="recipe-card" data-base-portions="4">
+                        <h3>Воздушное картофельное пюре</h3>
+                        <div class="portions-control">
+                            <span>Порций:</span>
+                            <button type="button" class="portion-btn minus">−</button>
+                            <span class="portion-count">4</span>
+                            <button type="button" class="portion-btn plus">+</button>
+                        </div>
+                        <h4>Ингредиенты:</h4>
+                        <ul class="ingredients-list">
+                            <li>Картофель <span><strong class="amount" data-base="800">800</strong> г</span></li>
+                            <li>Молоко горячее <span><strong class="amount" data-base="150">150</strong> мл</span></li>
+                            <li>Масло сливочное <span><strong class="amount" data-base="50">50</strong> г</span></li>
+                            <li>Соль <span><strong class="amount" data-base="1">1</strong> ч. л.</span></li>
+                        </ul>
+                        <p class="recipe-desc">Отварите очищенный картофель в подсоленной воде до готовности. Слейте воду, разомните картофель толкушкой со сливочным маслом, затем постепенно влейте горячее молоко.</p>
+                    </article>
+
+                    <article class="recipe-card" data-base-portions="3">
+                        <h3>Рассыпчатая гречка с луком</h3>
+                        <div class="portions-control">
+                            <span>Порций:</span>
+                            <button type="button" class="portion-btn minus">−</button>
+                            <span class="portion-count">3</span>
+                            <button type="button" class="portion-btn plus">+</button>
+                        </div>
+                        <h4>Ингредиенты:</h4>
+                        <ul class="ingredients-list">
+                            <li>Гречневая крупа <span><strong class="amount" data-base="200">200</strong> г</span></li>
+                            <li>Вода <span><strong class="amount" data-base="400">400</strong> мл</span></li>
+                            <li>Лук репчатый <span><strong class="amount" data-base="1">1</strong> шт.</span></li>
+                            <li>Масло сливочное <span><strong class="amount" data-base="30">30</strong> г</span></li>
+                        </ul>
+                        <p class="recipe-desc">Промойте гречку, залейте водой в пропорции 1:2, посолите и варите под крышкой на слабом огне 15 минут. В конце добавьте обжаренный до золотистости лук со сливочным маслом.</p>
+                    </article>
+
+                    <article class="recipe-card" data-base-portions="2">
+                        <h3>Овощи гриль в духовке</h3>
+                        <div class="portions-control">
+                            <span>Порций:</span>
+                            <button type="button" class="portion-btn minus">−</button>
+                            <span class="portion-count">2</span>
+                            <button type="button" class="portion-btn plus">+</button>
+                        </div>
+                        <h4>Ингредиенты:</h4>
+                        <ul class="ingredients-list">
+                            <li>Цукини <span><strong class="amount" data-base="1">1</strong> шт.</span></li>
+                            <li>Перец болгарский <span><strong class="amount" data-base="1">1</strong> шт.</span></li>
+                            <li>Баклажан <span><strong class="amount" data-base="1">1</strong> шт.</span></li>
+                            <li>Оливковое масло <span><strong class="amount" data-base="2">2</strong> ст. л.</span></li>
+                            <li>Прованские травы <span><strong class="amount" data-base="1">1</strong> ч. л.</span></li>
+                        </ul>
+                        <p class="recipe-desc">Нарежьте овощи крупными кусками, сбрызните оливковым маслом, посыпьте солью и травами. Выложите на противень в один слой и запекайте 20 минут при 200 °C.</p>
+                    </article>
+
+                </div>
+            </section>
+            <!-- 4. СДЕЛАЙ САМ -->
+            <section class="tab-content" id="content-4">
+                <h2 class="section-title">Сделай сам: рецепты из популярных ресторанов</h2>
+                <div class="recipe-grid">
+
+                    <article class="recipe-card" data-base-portions="2">
+                        <span class="restaurant-badge">Как в KFC / Rostic’s</span>
+                        <h3>Хрустящие куриные ножки</h3>
+                        <div class="portions-control">
+                            <span>Порций:</span>
+                            <button type="button" class="portion-btn minus">−</button>
+                            <span class="portion-count">2</span>
+                            <button type="button" class="portion-btn plus">+</button>
+                        </div>
+                        <h4>Ингредиенты:</h4>
+                        <ul class="ingredients-list">
+                            <li>Куриные голени <span><strong class="amount" data-base="4">4</strong> шт.</span></li>
+                            <li>Мука пшеничная <span><strong class="amount" data-base="150">150</strong> г</span></li>
+                            <li>Хлопья кукурузные <span><strong class="amount" data-base="80">80</strong> г</span></li>
+                            <li>Яйцо куриное <span><strong class="amount" data-base="1">1</strong> шт.</span></li>
+                            <li>Паприка копченая <span><strong class="amount" data-base="1">1</strong> ч. л.</span></li>
+                            <li>Чеснок сушеный <span><strong class="amount" data-base="1">1</strong> ч. л.</span></li>
+                        </ul>
+                        <p class="recipe-desc">Натрите голени солью, паприкой и сушеным чесноком. Обваляйте в муке, окуните во взбитое яйцо, затем плотно запанируйте в измельченных хлопьях. Жарьте во фритюре 12–15 минут при 170 °C.</p>
+                    </article>
+
+                    <article class="recipe-card" data-base-portions="2">
+                        <span class="restaurant-badge">Как в McDonald’s / Вкусно — и точка</span>
+                        <h3>Фирменный Биг-Бургер с соусом</h3>
+                        <div class="portions-control">
+                            <span>Порций:</span>
+                            <button type="button" class="portion-btn minus">−</button>
+                            <span class="portion-count">2</span>
+                            <button type="button" class="portion-btn plus">+</button>
+                        </div>
+                        <h4>Ингредиенты:</h4>
+                        <ul class="ingredients-list">
+                            <li>Говяжий фарш <span><strong class="amount" data-base="300">300</strong> г</span></li>
+                            <li>Булочки с кунжутом <span><strong class="amount" data-base="2">2</strong> шт.</span></li>
+                            <li>Сыр Чеддер ломтиками <span><strong class="amount" data-base="2">2</strong> шт.</span></li>
+                            <li>Маринованные огурцы <span><strong class="amount" data-base="2">2</strong> шт.</span></li>
+                            <li>Майонез <span><strong class="amount" data-base="2">2</strong> ст. л.</span></li>
+                            <li>Горчица и кетчуп <span>по <strong class="amount" data-base="1">1</strong> ч. л.</span></li>
+                        </ul>
+                        <p class="recipe-desc">Сформуйте тонкие котлеты, обжарьте по 2 минуты с каждой стороны, накройте сыром. Для соуса смешайте майонез, горчицу, кетчуп и мелко рубленный огурец. Соберите бургер на подсушенных булочках.</p>
+                    </article>
+
+                    <article class="recipe-card" data-base-portions="2">
+                        <span class="restaurant-badge">Как в Токио-Сити / Тануки</span>
+                        <h3>Острый суп Том Ям с креветками</h3>
+                        <div class="portions-control">
+                            <span>Порций:</span>
+                            <button type="button" class="portion-btn minus">−</button>
+                            <span class="portion-count">2</span>
+                            <button type="button" class="portion-btn plus">+</button>
+                        </div>
+                        <h4>Ингредиенты:</h4>
+                        <ul class="ingredients-list">
+                            <li>Тигровые креветки <span><strong class="amount" data-base="200">200</strong> г</span></li>
+                            <li>Паста Том Ям <span><strong class="amount" data-base="2">2</strong> ст. л.</span></li>
+                            <li>Кокосовое молоко <span><strong class="amount" data-base="150">150</strong> мл</span></li>
+                            <li>Шампиньоны <span><strong class="amount" data-base="100">100</strong> г</span></li>
+                            <li>Томаты черри <span><strong class="amount" data-base="6">6</strong> шт.</span></li>
+                            <li>Бульон или вода <span><strong class="amount" data-base="400">400</strong> мл</span></li>
+                        </ul>
+                        <p class="recipe-desc">В кипящем бульоне растворите пасту Том Ям, добавьте нарезанные грибы и варите 5 минут. Влейте кокосовое молоко, положите очищенные креветки и половинки черри, прогрейте 3 минуты.</p>
+                    </article>
+
+                </div>
+            </section>
